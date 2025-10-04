@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/brand.css"/>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif;background:var(--bg);color:var(--ink)}</style>
+  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif}</style>
 </head>
 <body>
 <header class="bg-white sticky top-0 z-50 border-b">
   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <a href="index.html" class="flex items-center gap-3">
-      <img src="assets/logo.svg" alt="Hasif" class="w-16 h-8"/>
+      <img src="assets/logo.svg" alt="Hasif" class="w-24"/>
       <div>
         <div class="text-lg font-semibold">منصة حصيف</div>
-        <div class="text-xs text-[var(--muted)]">نموذج أولي تفاعلي</div>
+        <div class="text-xs text-[var(--muted)]">النموذج الأولي التفاعلي</div>
       </div>
     </a>
     <nav class="hidden md:flex items-center gap-2 text-sm">
@@ -32,24 +32,8 @@
   </div>
 </header>
 <main class="max-w-7xl mx-auto px-4 py-6">
-<script src="assets/js/tables.js"></script>
-<nav class="mb-4 text-sm text-[var(--muted)]"><a href="index.html">الرئيسية</a> / المانحون</nav>
-<section class="card mb-6"><div class="font-semibold mb-2">المؤشرات</div><img src="assets/kpis_donor.png" class="rounded-xl border" alt="kpis"/></section>
-<section class="card mb-6">
-  <div class="font-semibold mb-2">برامج المنح المفتوحة</div>
-  <div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">البرنامج</th><th class="p-2 text-right text-xs bg-gray-50">الفئة</th><th class="p-2 text-right text-xs bg-gray-50">الميزانية</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">منح الابتكار الصحي</td><td class="p-2 text-sm">صحي</td><td class="p-2 text-sm">5M</td><td class="p-2 text-sm">مفتوح</td></tr><tr><td class="p-2 text-sm">منح تمكين الشباب</td><td class="p-2 text-sm">اجتماعي</td><td class="p-2 text-sm">2M</td><td class="p-2 text-sm">قيد المراجعة</td></tr><tr><td class="p-2 text-sm">منح التقنيات التعليمية</td><td class="p-2 text-sm">تعليمي</td><td class="p-2 text-sm">3M</td><td class="p-2 text-sm">مفتوح</td></tr></tbody></table></div>
-</section>
-<div class="font-semibold mt-6 mb-2">إنشاء/تحديث برنامج منح</div>
-<form class="grid md:grid-cols-3 gap-3 text-sm card" onsubmit="event.preventDefault(); alert('تم حفظ البرنامج (تجريبي)');">
-  <div><label class="block mb-1">اسم البرنامج</label><input class="w-full px-3 py-2 border rounded-xl"/></div>
-  <div><label class="block mb-1">الفئة</label><input class="w-full px-3 py-2 border rounded-xl"/></div>
-  <div><label class="block mb-1">الميزانية</label><input class="w-full px-3 py-2 border rounded-xl" placeholder="2,000,000"/></div>
-  <div class="md:col-span-3"><label class="block mb-1">المعايير</label><textarea class="w-full px-3 py-2 border rounded-xl" rows="3" placeholder="الأثر، الكفاءة، الاستدامة..."></textarea></div>
-  <div><label class="block mb-1">فترة التقديم</label><input class="w-full px-3 py-2 border rounded-xl" placeholder="2026-01-01 → 2026-02-01"/></div>
-  <div><label class="block mb-1">الجهات المؤهلة</label><input class="w-full px-3 py-2 border rounded-xl" placeholder="جمعيات، جامعات، شركات"/></div>
-  <div class="md:col-span-3"><button class="brand-btn alt">نشر البرنامج</button></div>
-</form>
-</main>
-<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v7</footer>
+<script src="assets/js/tables.js"></script><section class="grid md:grid-cols-3 gap-4 mb-6"><img src="assets/img/kpis_donor.png" class="card" alt="kpis"/><div class="card md:col-span-2"><div class="section-title">الخدمات المطورة</div><div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">الخدمة</th><th class="p-2 text-right text-xs bg-gray-50">الوصف</th></tr></thead><tbody><tr><td class="p-2 text-sm">إدارة برامج المنح</td><td class="p-2 text-sm">فتح التقديم والفرز والاعتماد</td></tr><tr><td class="p-2 text-sm">محفظة منح ذكية</td><td class="p-2 text-sm">توزيع ومتابعة الالتزامات</td></tr><tr><td class="p-2 text-sm">تقارير أثر مرئية</td><td class="p-2 text-sm">إنفوجرافيك وواجهات رسومية</td></tr></tbody></table></div></div></section>
+<section class="card mb-6"><div class="section-title">برامج منح مفتوحة</div><div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">البرنامج</th><th class="p-2 text-right text-xs bg-gray-50">الفئة</th><th class="p-2 text-right text-xs bg-gray-50">الميزانية</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">منح الابتكار الصحي</td><td class="p-2 text-sm">صحي</td><td class="p-2 text-sm">5M</td><td class="p-2 text-sm">مفتوح</td></tr><tr><td class="p-2 text-sm">تمكين الشباب</td><td class="p-2 text-sm">اجتماعي</td><td class="p-2 text-sm">2M</td><td class="p-2 text-sm">قيد المراجعة</td></tr></tbody></table></div></section></main>
+<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v9</footer>
 <script>const p=location.pathname.split('/').pop();document.querySelectorAll('.tablink').forEach(a=>{{if(a.getAttribute('href')===p){{a.classList.add('active')}}}})</script>
 </body></html>

@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/brand.css"/>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif;background:var(--bg);color:var(--ink)}</style>
+  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif}</style>
 </head>
 <body>
 <header class="bg-white sticky top-0 z-50 border-b">
   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <a href="index.html" class="flex items-center gap-3">
-      <img src="assets/logo.svg" alt="Hasif" class="w-16 h-8"/>
+      <img src="assets/logo.svg" alt="Hasif" class="w-24"/>
       <div>
         <div class="text-lg font-semibold">منصة حصيف</div>
-        <div class="text-xs text-[var(--muted)]">نموذج أولي تفاعلي</div>
+        <div class="text-xs text-[var(--muted)]">النموذج الأولي التفاعلي</div>
       </div>
     </a>
     <nav class="hidden md:flex items-center gap-2 text-sm">
@@ -35,29 +35,28 @@
 <script src="assets/js/tables.js"></script>
 <nav class="mb-4 text-sm text-[var(--muted)]"><a href="index.html">الرئيسية</a> / الشركاء</nav>
 <div class="grid md:grid-cols-4 gap-4">
-  <a class="partner-link card" href="https://ncnp.gov.sa/ar" target="_blank" rel="noopener">
-    <img src="assets/ncnp.svg" class="h-10 mb-3" alt="NCNP"/>
+  <a class="partner-link card" href="partner_ncnp.html">
+    <img src="assets/img/ncnp.svg" class="h-10 mb-3" alt="NCNP"/>
     <div class="font-semibold mb-1">المركز الوطني لتنمية القطاع غير الربحي</div>
-    <div class="text-sm text-[var(--muted)]">تمكين الجمعيات والحوكمة والربط بالمنح.</div>
+    <div class="text-sm text-[var(--muted)]">تمكين الجمعيات والحوكمة والأثر.</div>
   </a>
-  <a class="partner-link card" href="https://www.monshaat.gov.sa/ar" target="_blank" rel="noopener">
+  <a class="partner-link card" href="partner_monshaat.html">
     <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/Small_and_Medium_Enterprises_General_Authority_Logo.svg" class="h-10 mb-3" alt="Monsha'at"/>
     <div class="font-semibold mb-1">منشآت</div>
-    <div class="text-sm text-[var(--muted)]">حاضنات ومسرعات وربط بالتمويل والوظائف.</div>
+    <div class="text-sm text-[var(--muted)]">حاضنات ومسرعات وربط بالتمويل.</div>
   </a>
-  <a class="partner-link card" href="https://www.sdb.gov.sa/ar/" target="_blank" rel="noopener">
-    <img src="assets/sdb.webp" class="h-10 mb-3" alt="SDB"/>
+  <a class="partner-link card" href="partner_sdb.html">
+    <img src="assets/img/sdb.webp" class="h-10 mb-3" alt="SDB"/>
     <div class="font-semibold mb-1">بنك التنمية الاجتماعية</div>
-    <div class="text-sm text-[var(--muted)]">برامج التمويل ومحفظة القروض وتقارير الأثر.</div>
+    <div class="text-sm text-[var(--muted)]">التمويل والمنتجات الادخارية والقصص الناجحة.</div>
   </a>
-  <a class="partner-link card" href="https://hrda.gov.sa/ar" target="_blank" rel="noopener">
-    <img src="assets/hrda.svg" class="h-10 mb-3" alt="HRDA"/>
+  <a class="partner-link card" href="partner_hrda.html">
+    <img src="assets/img/hrda.svg" class="h-10 mb-3" alt="HRDA"/>
     <div class="font-semibold mb-1">هيئة تطوير حائل</div>
-    <div class="text-sm text-[var(--muted)]">لوحة مشاريع واعتماد فعاليات وتقارير أثر.</div>
+    <div class="text-sm text-[var(--muted)]">مشاريع البنية والتطوير الإقليمي.</div>
   </a>
 </div>
-<p class="text-xs text-[var(--muted)] mt-4">* الجداول في الصفحات الآن قابلة للبحث والفرز مباشرة من الواجهة.</p>
 </main>
-<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v7</footer>
+<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v9</footer>
 <script>const p=location.pathname.split('/').pop();document.querySelectorAll('.tablink').forEach(a=>{{if(a.getAttribute('href')===p){{a.classList.add('active')}}}})</script>
 </body></html>

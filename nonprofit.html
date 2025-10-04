@@ -7,16 +7,16 @@
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="assets/brand.css"/>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif;background:var(--bg);color:var(--ink)}</style>
+  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif}</style>
 </head>
 <body>
 <header class="bg-white sticky top-0 z-50 border-b">
   <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
     <a href="index.html" class="flex items-center gap-3">
-      <img src="assets/logo.svg" alt="Hasif" class="w-16 h-8"/>
+      <img src="assets/logo.svg" alt="Hasif" class="w-24"/>
       <div>
         <div class="text-lg font-semibold">منصة حصيف</div>
-        <div class="text-xs text-[var(--muted)]">نموذج أولي تفاعلي</div>
+        <div class="text-xs text-[var(--muted)]">النموذج الأولي التفاعلي</div>
       </div>
     </a>
     <nav class="hidden md:flex items-center gap-2 text-sm">
@@ -32,20 +32,9 @@
   </div>
 </header>
 <main class="max-w-7xl mx-auto px-4 py-6">
-<script src="assets/js/tables.js"></script>
-<nav class="mb-4 text-sm text-[var(--muted)]"><a href="index.html">الرئيسية</a> / غير الربحي</nav>
-<section class="card mb-6"><div class="font-semibold mb-2">المؤشرات</div><img src="assets/kpis_nonprofit.png" class="rounded-xl border" alt="kpis"/></section>
-<section class="grid md:grid-cols-2 gap-4">
-  <div class="card">
-    <div class="font-semibold mb-2">إدارة المشاريع</div>
-    <div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">المشروع</th><th class="p-2 text-right text-xs bg-gray-50">الميزانية</th><th class="p-2 text-right text-xs bg-gray-50">الداعم</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">حفظ النعمة</td><td class="p-2 text-sm">1.2M</td><td class="p-2 text-sm">بنك التنمية</td><td class="p-2 text-sm">قيد التمويل</td></tr><tr><td class="p-2 text-sm">تمكين المتطوعين</td><td class="p-2 text-sm">350K</td><td class="p-2 text-sm">مانح خاص</td><td class="p-2 text-sm">قيد التنفيذ</td></tr><tr><td class="p-2 text-sm">مبادرات محو الأمية</td><td class="p-2 text-sm">900K</td><td class="p-2 text-sm">NCNP</td><td class="p-2 text-sm">مكتمل</td></tr></tbody></table></div>
-  </div>
-  <div class="card">
-    <div class="font-semibold mb-2">حملات التبرع</div>
-    <div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">الحملة</th><th class="p-2 text-right text-xs bg-gray-50">الهدف</th><th class="p-2 text-right text-xs bg-gray-50">المحصّل</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">دفء الشتاء</td><td class="p-2 text-sm">500K</td><td class="p-2 text-sm">210K</td><td class="p-2 text-sm">نشطة</td></tr><tr><td class="p-2 text-sm">سقيا الماء</td><td class="p-2 text-sm">300K</td><td class="p-2 text-sm">315K</td><td class="p-2 text-sm">مكتملة</td></tr><tr><td class="p-2 text-sm">كسوة العيد</td><td class="p-2 text-sm">200K</td><td class="p-2 text-sm">45K</td><td class="p-2 text-sm">جارية</td></tr></tbody></table></div>
-  </div>
-</section>
-</main>
-<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v7</footer>
+<script src="assets/js/tables.js"></script><section class="grid md:grid-cols-3 gap-4 mb-6"><img src="assets/img/kpis_nonprofit.png" class="card" alt="kpis"/><div class="card md:col-span-2"><div class="section-title">الخدمات المطورة</div><div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">الخدمة</th><th class="p-2 text-right text-xs bg-gray-50">الوصف</th></tr></thead><tbody><tr><td class="p-2 text-sm">تصنيف الجمعيات</td><td class="p-2 text-sm">شفافية/أثر/مجالات</td></tr><tr><td class="p-2 text-sm">لوحة أثر اجتماعي</td><td class="p-2 text-sm">عدد المستفيدين وقصص النجاح</td></tr><tr><td class="p-2 text-sm">التطوع الاحترافي</td><td class="p-2 text-sm">مطابقة مهارات المتطوعين مع الاحتياجات</td></tr></tbody></table></div></div></section>
+<section class="card mb-6"><div class="section-title">إدارة المشاريع</div><div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">المشروع</th><th class="p-2 text-right text-xs bg-gray-50">الميزانية</th><th class="p-2 text-right text-xs bg-gray-50">الداعم</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">حفظ النعمة</td><td class="p-2 text-sm">1.2M</td><td class="p-2 text-sm">بنك التنمية</td><td class="p-2 text-sm">قيد التمويل</td></tr><tr><td class="p-2 text-sm">تمكين المتطوعين</td><td class="p-2 text-sm">350K</td><td class="p-2 text-sm">مانح خاص</td><td class="p-2 text-sm">قيد التنفيذ</td></tr></tbody></table></div></section>
+<section class="card mb-6"><div class="section-title">حملات التبرع</div><div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">الحملة</th><th class="p-2 text-right text-xs bg-gray-50">الهدف</th><th class="p-2 text-right text-xs bg-gray-50">المحصّل</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">دفء الشتاء</td><td class="p-2 text-sm">500K</td><td class="p-2 text-sm">210K</td><td class="p-2 text-sm">نشطة</td></tr><tr><td class="p-2 text-sm">سقيا الماء</td><td class="p-2 text-sm">300K</td><td class="p-2 text-sm">315K</td><td class="p-2 text-sm">مكتملة</td></tr></tbody></table></div></section></main>
+<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v9</footer>
 <script>const p=location.pathname.split('/').pop();document.querySelectorAll('.tablink').forEach(a=>{{if(a.getAttribute('href')===p){{a.classList.add('active')}}}})</script>
 </body></html>
