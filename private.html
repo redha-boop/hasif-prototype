@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>حساب القطاع الخاص</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/brand.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif;background:var(--bg);color:var(--ink)}</style>
+</head>
+<body>
+<header class="bg-white sticky top-0 z-50 border-b">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="assets/logo.svg" alt="Hasif" class="w-16 h-8"/>
+      <div>
+        <div class="text-lg font-semibold">منصة حصيف</div>
+        <div class="text-xs text-[var(--muted)]">نموذج أولي تفاعلي</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-2 text-sm">
+      <a class="tablink" href="gov.html">الحكومة</a>
+      <a class="tablink" href="emirate.html">الإمارة</a>
+      <a class="tablink" href="private.html">القطاع الخاص</a>
+      <a class="tablink" href="nonprofit.html">غير الربحي</a>
+      <a class="tablink" href="university.html">الجامعات</a>
+      <a class="tablink" href="individual.html">الأفراد</a>
+      <a class="tablink" href="donor.html">المانحون</a>
+      <a class="tablink" href="partners.html">الشركاء</a>
+    </nav>
+  </div>
+</header>
+<main class="max-w-7xl mx-auto px-4 py-6">
+<script src="assets/js/tables.js"></script>
+<nav class="mb-4 text-sm text-[var(--muted)]"><a href="index.html">الرئيسية</a> / القطاع الخاص</nav>
+<section class="card mb-6"><div class="font-semibold mb-2">المؤشرات</div><img src="assets/kpis_private.png" class="rounded-xl border" alt="kpis"/></section>
+<section class="grid md:grid-cols-2 gap-4">
+  <div class="card">
+    <div class="font-semibold mb-2">مبادرات المسؤولية الاجتماعية CSR</div>
+    <div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">المبادرة</th><th class="p-2 text-right text-xs bg-gray-50">الهدف</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th><th class="p-2 text-right text-xs bg-gray-50">الأثر</th></tr></thead><tbody><tr><td class="p-2 text-sm">غرس مليون شجرة</td><td class="p-2 text-sm">بيئي</td><td class="p-2 text-sm">نشطة</td><td class="p-2 text-sm">+22K طن CO2</td></tr><tr><td class="p-2 text-sm">تمكين المخرجات التقنية</td><td class="p-2 text-sm">تعليمي</td><td class="p-2 text-sm">منتهية</td><td class="p-2 text-sm">1200 مستفيد</td></tr><tr><td class="p-2 text-sm">إثراء المحتوى العربي</td><td class="p-2 text-sm">معرفي</td><td class="p-2 text-sm">قيد الإطلاق</td><td class="p-2 text-sm">—</td></tr></tbody></table></div>
+  </div>
+  <div class="card">
+    <div class="font-semibold mb-2">فرص الاستثمار</div>
+    <div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">الفرصة</th><th class="p-2 text-right text-xs bg-gray-50">العائد المتوقع</th><th class="p-2 text-right text-xs bg-gray-50">المخاطر</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">حاضنة ابتكار زراعي</td><td class="p-2 text-sm">8%</td><td class="p-2 text-sm">منخفضة</td><td class="p-2 text-sm">مطروحة</td></tr><tr><td class="p-2 text-sm">مسرعة طاقة نظيفة</td><td class="p-2 text-sm">12%</td><td class="p-2 text-sm">متوسطة</td><td class="p-2 text-sm">قيد المراجعة</td></tr><tr><td class="p-2 text-sm">صندوق تقنيات تعليمية</td><td class="p-2 text-sm">15%</td><td class="p-2 text-sm">مرتفعة</td><td class="p-2 text-sm">مطروحة</td></tr></tbody></table></div>
+  </div>
+</section>
+</main>
+<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v7</footer>
+<script>const p=location.pathname.split('/').pop();document.querySelectorAll('.tablink').forEach(a=>{{if(a.getAttribute('href')===p){{a.classList.add('active')}}}})</script>
+</body></html>

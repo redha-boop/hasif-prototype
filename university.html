@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>حساب الجامعة</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/brand.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>body{font-family:'Cairo',system-ui,-apple-system,Segoe UI,Roboto,'Noto Naskh Arabic',sans-serif;background:var(--bg);color:var(--ink)}</style>
+</head>
+<body>
+<header class="bg-white sticky top-0 z-50 border-b">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="assets/logo.svg" alt="Hasif" class="w-16 h-8"/>
+      <div>
+        <div class="text-lg font-semibold">منصة حصيف</div>
+        <div class="text-xs text-[var(--muted)]">نموذج أولي تفاعلي</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-2 text-sm">
+      <a class="tablink" href="gov.html">الحكومة</a>
+      <a class="tablink" href="emirate.html">الإمارة</a>
+      <a class="tablink" href="private.html">القطاع الخاص</a>
+      <a class="tablink" href="nonprofit.html">غير الربحي</a>
+      <a class="tablink" href="university.html">الجامعات</a>
+      <a class="tablink" href="individual.html">الأفراد</a>
+      <a class="tablink" href="donor.html">المانحون</a>
+      <a class="tablink" href="partners.html">الشركاء</a>
+    </nav>
+  </div>
+</header>
+<main class="max-w-7xl mx-auto px-4 py-6">
+<script src="assets/js/tables.js"></script>
+<nav class="mb-4 text-sm text-[var(--muted)]"><a href="index.html">الرئيسية</a> / الجامعة</nav>
+<section class="card mb-6"><div class="font-semibold mb-2">المؤشرات</div><img src="assets/kpis_uni.png" class="rounded-xl border" alt="kpis"/></section>
+<section class="grid md:grid-cols-2 gap-4">
+  <div class="card">
+    <div class="font-semibold mb-2">فرص تدريب تعاوني</div>
+    <div class="overflow-auto"><table class="min-w-full interactive"><thead><tr><th class="p-2 text-right text-xs bg-gray-50">المنشأة</th><th class="p-2 text-right text-xs bg-gray-50">التخصص</th><th class="p-2 text-right text-xs bg-gray-50">المقاعد</th><th class="p-2 text-right text-xs bg-gray-50">الحالة</th></tr></thead><tbody><tr><td class="p-2 text-sm">شركة تقنية</td><td class="p-2 text-sm">علوم حاسب</td><td class="p-2 text-sm">5</td><td class="p-2 text-sm">متاحة</td></tr><tr><td class="p-2 text-sm">مستشفى تعليمي</td><td class="p-2 text-sm">تمريض</td><td class="p-2 text-sm">8</td><td class="p-2 text-sm">مكتملة</td></tr><tr><td class="p-2 text-sm">شركة طاقة</td><td class="p-2 text-sm">هندسة كهربائية</td><td class="p-2 text-sm">3</td><td class="p-2 text-sm">متاحة</td></tr></tbody></table></div>
+  </div>
+  <div class="card">
+    <div class="font-semibold mb-2">مطابقة الطلاب مع الفرص</div>
+    <form class="grid md:grid-cols-4 gap-3 text-sm" onsubmit="event.preventDefault(); alert('تمت المطابقة (تجريبي)');">
+      <div><label class="block mb-1">المنشأة</label><input class="w-full px-3 py-2 border rounded-xl"/></div>
+      <div><label class="block mb-1">التخصص المطلوب</label><input class="w-full px-3 py-2 border rounded-xl"/></div>
+      <div><label class="block mb-1">عدد المقاعد</label><input class="w-full px-3 py-2 border rounded-xl" placeholder="5"/></div>
+      <div><label class="block mb-1">الفترة</label><input class="w-full px-3 py-2 border rounded-xl" placeholder="2026-02-01 → 2026-05-30"/></div>
+      <div class="md:col-span-4"><button class="brand-btn">مطابقة الطلاب</button></div>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="text-center text-xs text-[var(--muted)] py-8">© Hasif Prototype v7</footer>
+<script>const p=location.pathname.split('/').pop();document.querySelectorAll('.tablink').forEach(a=>{{if(a.getAttribute('href')===p){{a.classList.add('active')}}}})</script>
+</body></html>
